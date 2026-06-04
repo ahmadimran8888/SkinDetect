@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">DermaScan</string>
+    <string name="tagline">AI Skin Disease Detection</string>
+    <string name="home">Home</string>
+    <string name="scan">Scan</string>
+    <string name="history">History</string>
+    <string name="total_scans">Total Scans</string>
+    <string name="diseases_found">Diseases Found</string>
+    <string name="capture">Capture</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="learn_more">Learn More</string>
+    <string name="save_result">Save Result</string>
+    <string name="share_result">Share Result</string>
+    <string name="doctor_specialization">Specialization</string>
+    <string name="hospital">Hospital</string>
+    <string name="rating">Rating</string>
+    <string name="search_doctors">Search Doctors</string>
+    <string name="no_history">No scan history found</string>
+</resources>

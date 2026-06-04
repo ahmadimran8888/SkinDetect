@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Johnson",
+    "specialization": "Dermatologist",
+    "hospital": "City Skin Clinic",
+    "rating": 4.8,
+    "phone": "+1234567890"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Michael Chen",
+    "specialization": "Oncologist",
+    "hospital": "Central Cancer Center",
+    "rating": 4.9,
+    "phone": "+1234567891"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Emily Brown",
+    "specialization": "Dermatologist",
+    "hospital": "DermaCare Hospital",
+    "rating": 4.7,
+    "phone": "+1234567892"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Robert Wilson",
+    "specialization": "General Dermatologist",
+    "hospital": "Westside Medical",
+    "rating": 4.5,
+    "phone": "+1234567893"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Lisa Garcia",
+    "specialization": "Oncologist",
+    "hospital": "Hope Oncology",
+    "rating": 4.9,
+    "phone": "+1234567894"
+  },
+  {
+    "id": 6,
+    "name": "Dr. James Lee",
+    "specialization": "Dermatologist",
+    "hospital": "North Skin Institute",
+    "rating": 4.6,
+    "phone": "+1234567895"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Anna White",
+    "specialization": "Dermatologist",
+    "hospital": "Skin Health Clinic",
+    "rating": 4.8,
+    "phone": "+1234567896"
+  },
+  {
+    "id": 8,
+    "name": "Dr. David Miller",
+    "specialization": "General Dermatologist",
+    "hospital": "Southside Wellness",
+    "rating": 4.4,
+    "phone": "+1234567897"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Karen Taylor",
+    "specialization": "Oncologist",
+    "hospital": "Metro Cancer Institute",
+    "rating": 4.9,
+    "phone": "+1234567898"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Chris Evans",
+    "specialization": "Dermatologist",
+    "hospital": "Eastside Derma",
+    "rating": 4.7,
+    "phone": "+1234567899"
+  }
+]
